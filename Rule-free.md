@@ -1,0 +1,2 @@
+Every container I've come across implements some sort of rule system. A rule system that needs to be loaded each and every time you run your application.
+We can tag shared instances of classes without having to have a rule system by labeling classes with an empty, but known, interface.
