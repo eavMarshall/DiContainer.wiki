@@ -1,0 +1,3 @@
+In php you don't have a truly immutable object. The container always holds some state. This state is made of the caches of classes that implements SingleInstance and the overriding rules.
+The class definitions can not change while your application is running, and override rules can not be change once the container is instantiated.
+So there could be a strong argument that the container is immutable.
