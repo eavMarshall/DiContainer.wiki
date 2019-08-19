@@ -18,3 +18,24 @@ $myClass3 = $secondContainer->getInstanceOf(MyClass::class);
 
 $this->assertSame($myClass1, $myClass3); //fail, not the same instance
 ```
+
+### Constructor parameters without type hinting
+The default behavior is to pass a null for parameters without type hinting
+
+```php
+class MyClass {
+  private $name;
+  public function __construct($name) {
+    $this->name = $name;
+  }
+
+  public function getName()
+  {
+    return $this->name;
+  }
+}
+
+$diContainer= new DIContainer();
+$myClass1 = $diContainer->getInstanceOf(MyClass::class);
+$this->assertNull($myClass1->getName()); //passes name is null
+```
