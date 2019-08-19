@@ -1,3 +1,5 @@
+[What is boiler plate code?](https://github.com/eavMarshall/DiContainer/wiki/What-is-boiler-plate-code%3F)
+
 ### A - Z tests
 This test creates classes A - Z. Class B has a dependency on A, Class C has a dependency on B, all the way down to Z
 
