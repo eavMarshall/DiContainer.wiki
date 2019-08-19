@@ -1,5 +1,6 @@
 A few [Gotcha](https://en.wikipedia.org/wiki/Gotcha_%28programming%29) moments to look out for
 
+### Containers keep their own state
 Classes that implement the interface SingleInstance return the same instance. But only for instances created by that container.
 
 ```php
