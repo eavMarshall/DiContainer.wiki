@@ -39,3 +39,6 @@ $diContainer= new DIContainer();
 $myClass1 = $diContainer->getInstanceOf(MyClass::class);
 $this->assertNull($myClass1->getName()); //passes name is null
 ```
+
+### Circular dependency
+This can can happen on objects that are not of SingleInstance.
