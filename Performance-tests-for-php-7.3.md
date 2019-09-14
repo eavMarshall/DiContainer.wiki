@@ -5,70 +5,70 @@ This test creates classes A - Z. Class B has a dependency on A, Class C has a de
 
 Class | Dice | DIContainer | PHP-DI | Boiler plate
 --- | --- | --- | --- | ---
-A|0.32ms|0.27ms|2.21ms|0.16ms
-B|0.94ms|0.73ms|3.72ms|0.44ms
-C|1.67ms|1.15ms|3.71ms|0.44ms
-D|2.31ms|1.55ms|5.73ms|1.05ms
-E|6.2ms|2ms|3.37ms|0.59ms
-F|3.63ms|2.49ms|3.42ms|1.02ms
-G|4.85ms|2.85ms|3.4ms|0.77ms
-H|4.87ms|3.24ms|3.34ms|0.9ms
-I|5.58ms|3.71ms|3.86ms|1.01ms
-J|7.76ms|4.1ms|3.35ms|1.09ms
-K|6.78ms|4.48ms|3.3ms|1.2ms
-L|7.5ms|4.86ms|3.33ms|1.28ms
-M|8.15ms|5.37ms|3.31ms|1.37ms
-N|8.76ms|5.74ms|3.31ms|1.49ms
-O|9.35ms|6.13ms|3.39ms|1.58ms
-P|10.01ms|6.58ms|3.33ms|1.67ms
-Q|10.72ms|7.17ms|3.38ms|1.77ms
-R|11.31ms|7.56ms|3.33ms|1.9ms
-S|13.28ms|8ms|3.41ms|2.03ms
-T|12.98ms|8.41ms|3.65ms|2.25ms
-U|15.5ms|8.75ms|3.32ms|2.26ms
-V|14.44ms|9.01ms|3.32ms|2.3ms
-W|17.04ms|9.61ms|3.38ms|2.52ms
-X|16.39ms|10.34ms|3.48ms|2.86ms
-Y|16.7ms|10.91ms|3.48ms|2.87ms
-Z|17.57ms|11.02ms|4.55ms|2.71ms
+A|0.42ms|0.28ms|2.31ms|0.15ms
+B|0.97ms|0.74ms|3.59ms|0.27ms
+C|1.69ms|1.18ms|3.63ms|0.36ms
+D|2.37ms|1.6ms|3.37ms|0.51ms
+E|5.73ms|3.46ms|5.95ms|1ms
+F|5.9ms|4.05ms|4.3ms|0.74ms
+G|4.38ms|2.87ms|3.41ms|0.77ms
+H|4.99ms|3.25ms|3.46ms|0.88ms
+I|5.55ms|3.73ms|3.53ms|1ms
+J|6.27ms|4.36ms|3.85ms|1.12ms
+K|7.18ms|4.97ms|3.63ms|1.22ms
+L|8.35ms|5.77ms|3.63ms|1.25ms
+M|8.13ms|5.39ms|3.36ms|1.39ms
+N|8.8ms|5.79ms|3.42ms|1.48ms
+O|9.38ms|6.28ms|3.45ms|1.54ms
+P|10.07ms|6.66ms|3.51ms|1.72ms
+Q|10.92ms|7.53ms|3.81ms|1.9ms
+R|12.15ms|7.56ms|3.72ms|1.92ms
+S|12.89ms|8.68ms|3.54ms|2.11ms
+T|13.06ms|8.41ms|3.42ms|2.18ms
+U|13.66ms|9.04ms|3.74ms|2.26ms
+V|14.25ms|9.77ms|3.61ms|2.43ms
+W|14.83ms|9.9ms|3.43ms|2.49ms
+X|15.62ms|11.29ms|3.59ms|2.77ms
+Y|16.06ms|10.96ms|3.35ms|2.77ms
+Z|17.14ms|11ms|3.41ms|2.71ms
 
 ### Create class SessionInfo as a singleton and inject it into new instance of ClassHoldingSessionInfoIsUpdated 1000 times
 Container | Time
 --- | ---
-Dice|1.18ms
-DiContainer|0.71ms
+Dice|1.14ms
+DiContainer|0.69ms
 
 ### Create instance 3 level deep x2 each layer 1000 times
 Container | Time
 --- | ---
-Dice|4.06ms
-DiContainer|3.06ms
+Dice|4.34ms
+DiContainer|3.05ms
 
 ### Create AllClassesAToZDependencies 1000 times
 This class has a dependency on all the A - Z classes
 
 Container | Time
 --- | ---
-Dice|232.75ms
-DiContainer|151.44ms
-PHP DI|22.47ms
+Dice|275.68ms
+DiContainer|155.66ms
+PHP DI|24.12ms
 
 ### Create AllClassesAToZDependenciesWithDice 1000 times
 This class has a dependency on dice, a single instance and AllClassesAToZDependencies
 
 Container | Time
 --- | ---
-Dice|238.37ms
+Dice|235.29ms
 
 ### Create AllClassesAToZDependencies 1000 times
 This class has a dependency on DIContainer, a single instance and AllClassesAToZDependenciesWithDiContainer
 
 Container | Time
 --- | ---
-DiContainer|152.79ms
+DiContainer|153.15ms
 
 ### Inject itself into class 1000 times
 Container | Time
 --- | ---
-Dice|1.33ms
-DiContainer|0.13ms
+Dice|1.6ms
+DiContainer|0.71ms
